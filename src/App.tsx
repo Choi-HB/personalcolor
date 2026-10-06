@@ -74,7 +74,7 @@ export default function App() {
       />
 
       {/* Main View Router */}
-      <main className="flex-1 pb-16">
+      <main className="flex-1 pb-24 sm:pb-16">
         {currentTab === 'diagnose' && (
           <DiagnosisCameraUpload
             onDiagnosisComplete={handleDiagnosisComplete}
