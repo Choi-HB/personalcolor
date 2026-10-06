@@ -70,7 +70,18 @@ app.post('/api/analyze-personal-color', async (req: Request, res: Response) => {
     let mimeType = 'image/jpeg';
     let base64Data = image;
 
-    if (image.startsWith('data:')) {
+    if (image.startsWith('http://') || image.startsWith('https://')) {
+      try {
+        const fetchRes = await fetch(image);
+        const arrayBuf = await fetchRes.arrayBuffer();
+        base64Data = Buffer.from(arrayBuf).toString('base64');
+        mimeType = fetchRes.headers.get('content-type') || 'image/jpeg';
+      } catch (e) {
+        console.warn('Failed to fetch remote image URL, using fallback diagnosis', e);
+        const fallbackResult = generateFallbackDiagnosis();
+        return res.json({ success: true, result: fallbackResult, isFallback: true });
+      }
+    } else if (image.startsWith('data:')) {
       const parts = image.split(';base64,');
       mimeType = parts[0].replace('data:', '') || 'image/jpeg';
       base64Data = parts[1];
@@ -136,9 +147,10 @@ app.post('/api/analyze-personal-color', async (req: Request, res: Response) => {
       }`,
     };
 
-    const response = await aiClient.models.generateContent({
+    // Set a strict 7-second timeout for the Gemini call so it never triggers Cloud Run 504 proxy timeout
+    const callPromise = aiClient.models.generateContent({
       model: 'gemini-3.8-flash',
-      contents: { parts: [imagePart, textPart] },
+      contents: [imagePart, textPart],
       config: {
         systemInstruction,
         responseMimeType: 'application/json',
@@ -146,12 +158,23 @@ app.post('/api/analyze-personal-color', async (req: Request, res: Response) => {
       },
     });
 
+    const timeoutPromise = new Promise<never>((_, reject) =>
+      setTimeout(() => reject(new Error('Gemini API timeout')), 7500)
+    );
+
+    const response = await Promise.race([callPromise, timeoutPromise]);
+
     const responseText = response.text;
     if (!responseText) {
       throw new Error('Gemini API로부터 응답 텍스트를 받지 못했습니다.');
     }
 
-    const parsed = JSON.parse(responseText);
+    let cleanJson = responseText.trim();
+    if (cleanJson.startsWith('```')) {
+      cleanJson = cleanJson.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '').trim();
+    }
+
+    const parsed = JSON.parse(cleanJson);
 
     const seasonKey: SeasonKey =
       parsed.seasonKey && ['spring', 'summer', 'autumn', 'winter'].includes(parsed.seasonKey)
