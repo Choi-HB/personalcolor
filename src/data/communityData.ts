@@ -1,0 +1,157 @@
+import { CommunityPost } from '../types/personalColor';
+
+export const INITIAL_COMMUNITY_POSTS: CommunityPost[] = [
+  {
+    id: 'post-1',
+    author: {
+      name: '체리블라썸',
+      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
+      personalColor: '여름 쿨 라이트',
+      skinType: '수부지 / 21호',
+    },
+    title: '여쿨라 인생 틴트 3종 발색 비교 & 올리브영 세일 추천템!',
+    content:
+      '안녕하세요! 여름 쿨톤 라이트 진단받고 립 유목민 생활 3년 하다가 정착한 3가지 인생템 공유해요.\n\n1. 롬앤 베어 그레이프: 여쿨라/뮤트 걸친 분들은 무조건 사야 함. 텁텁하지 않고 맑은 모브빛이라 생얼에도 찰떡이에요.\n2. 페리페라 갓기천사: 바르는 순간 형광등 탁 켜지는 물먹은 여쿨 핑크! 데일리로 제일 손이 자주 가요.\n3. 클리오 데일리 모브: 약속 있는 날 분위기 낼 때 안쪽에 발라주면 너무 고급져요.\n\nTip: 노란기 도는 코랄은 베이스로도 쓰지 마시고, 립밤도 핑크빛 도는 쿨톤 립밤으로 통일하면 지속력이 훨씬 예뻐요!',
+    seasonCategory: 'summer',
+    tags: ['여름쿨톤', '여쿨라', '립추천', '올리브영', '발색후기'],
+    cosmeticsMentioned: [
+      { brand: '롬앤', name: '쥬시 래스팅 틴트', shade: '25 베어 그레이프', hex: '#B96778' },
+      { brand: '페리페라', name: '잉크 무드 글로이 틴트', shade: '04 갓기천사', hex: '#EB7792' },
+      { brand: '클리오', name: '크리스탈 글램 틴트', shade: '06 데일리 모브', hex: '#9F5B6E' },
+    ],
+    likes: 142,
+    commentsCount: 18,
+    bookmarksCount: 96,
+    createdAt: '2시간 전',
+    isLiked: false,
+    isBookmarked: false,
+    imageUrl: 'https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600&auto=format&fit=crop&q=80',
+    comments: [
+      {
+        id: 'c1-1',
+        author: { name: '민트초코', personalColor: '여름 쿨톤' },
+        content: '베어그레이프 진짜 저도 3통째 비웠어요 ㅠㅠ 갓기천사랑 꿀조합이네요!',
+        createdAt: '1시간 전',
+      },
+      {
+        id: 'c1-2',
+        author: { name: '소라빛하늘', personalColor: '여름 쿨 라이트' },
+        content: '노란기 도는 립 바르면 턱 쪽 칙칙해지는 거 공감 100%입니다 ㅠㅠ',
+        createdAt: '45분 전',
+      },
+    ],
+  },
+  {
+    id: 'post-2',
+    author: {
+      name: '어텀무드',
+      avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80',
+      personalColor: '가을 웜 뮤트',
+      skinType: '건성 / 23호',
+    },
+    title: '가을 웜톤 음영 메이크업: 텁텁하지 않게 연출하는 치크 & 섀도우 꿀팁',
+    content:
+      '가을 웜톤이라고 해서 갈색을 무작정 덧바르면 눈두덩이가 멍든 것처럼 무거워지는 경험 다들 있으시죠?\n\n제가 메이크업 아티스트 클래스 듣고 터득한 3가지 공식이에요:\n- 섀도우: 붉은기/회색기 쏙 뺀 밀크티 베이지로 눈두덩이 유분기만 정돈하고, 쌍꺼풀 라인에만 소프트 카라멜 브라운을 살짝 블렌딩하기.\n- 치크: 핑크빛 피하고 진저 베이지나 누드 팝으로 광대 바깥에서 관자놀이 쪽으로 쓸어주면 얼굴 여백이 자연스럽게 줄어들어요.\n- 립: 맥 칠리나 힌스 크레이브 톡톡 두드려 스머징하면 분위기 끝판왕!',
+    seasonCategory: 'autumn',
+    tags: ['가을웜톤', '가을뮤트', '음영메이크업', '치크추천', '메이크업꿀팁'],
+    cosmeticsMentioned: [
+      { brand: '클리오', name: '프로 아이 팔레트 에어', shade: '03 뮤트 라이브러리', hex: '#AF7E68' },
+      { brand: '맥', name: '러스터글래스 립스틱', shade: '544 비즈니스 캐주얼', hex: '#A5362B' },
+      { brand: '크리니크', name: '치크 팝', shade: '05 누드 팝', hex: '#E5A486' },
+    ],
+    likes: 189,
+    commentsCount: 24,
+    bookmarksCount: 154,
+    createdAt: '5시간 전',
+    isLiked: false,
+    isBookmarked: true,
+    imageUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&auto=format&fit=crop&q=80',
+    comments: [
+      {
+        id: 'c2-1',
+        author: { name: '가을바람', personalColor: '가을 웜 딥' },
+        content: '누드팝은 진짜 가을 웜톤 평생 소장템 인정합니다 ㅎㅎ 섀도우 팁 감사해요!',
+        createdAt: '3시간 전',
+      },
+    ],
+  },
+  {
+    id: 'post-3',
+    author: {
+      name: '햇살피치',
+      avatar: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=150&auto=format&fit=crop&q=80',
+      personalColor: '봄 웜 브라이트',
+      skinType: '복합성 / 21호',
+    },
+    title: '봄 웜톤이 절대 실패 안 하는 살구 코랄 블러셔 + 글리터 조합 ✨',
+    content:
+      '봄 웜톤 분들은 탁한 회색빛 음영은 멀리하고, "맑은 살구빛"과 "샴페인 글리터"에 집중해보세요!\n\n볼에는 롬앤 피치칩 넓게 펴 바르고, 눈 앞머리와 애교살에 데이지크 샴페인 쉬머 얹어주면 눈빛이 2배로 맑아 보여요.\n립은 데이지크 피치 듀 틴트 추천합니다. 봄 웜은 역시 생기가 생명이에요!',
+    seasonCategory: 'spring',
+    tags: ['봄웜톤', '봄웜브라이트', '살구코랄', '글리터', '생기메이크업'],
+    cosmeticsMentioned: [
+      { brand: '롬앤', name: '베러 댄 치크', shade: '피치칩', hex: '#F7A78C' },
+      { brand: '데이지크', name: '쥬시 듀이 틴트', shade: '03 피치 듀', hex: '#FF8A80' },
+    ],
+    likes: 98,
+    commentsCount: 11,
+    bookmarksCount: 72,
+    createdAt: '어제',
+    isLiked: false,
+    isBookmarked: false,
+    comments: [],
+  },
+  {
+    id: 'post-4',
+    author: {
+      name: '아이시베리',
+      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
+      personalColor: '겨울 쿨 딥',
+      skinType: '중성 / 19호',
+    },
+    title: '겨울 쿨톤 딥/다크 블랙 헤어 염색 & 플럼 립 솔직 리뷰 (ft. 롬앤 아이시)',
+    content:
+      '갈색 염색만 하면 묘하게 촌스러워 보였던 이유가 겨울 쿨톤이라 그랬더군요...\n얼마 전에 블루블랙으로 톤다운하고 롬앤 아이시 발랐더니 친구들이 다 이목구비 뚜렷해졌다고 난리예요.\n\n겨쿨 분들 중 브라운 렌즈 끼시는 분들은 그레이나 딥 블랙 렌즈로 바꿔보세요. 눈 흰자가 훨씬 맑아지고 피부 톤도 백옥처럼 보입니다.',
+    seasonCategory: 'winter',
+    tags: ['겨울쿨톤', '겨울딥', '블루블랙', '플럼립', '톤다운'],
+    cosmeticsMentioned: [
+      { brand: '롬앤', name: '제로 벨벳 틴트', shade: '08 아이시', hex: '#B22A59' },
+      { brand: '클리오', name: '쉬폰 블러 틴트', shade: '09 딥플럼', hex: '#8D1E4A' },
+    ],
+    likes: 215,
+    commentsCount: 32,
+    bookmarksCount: 184,
+    createdAt: '2일 전',
+    isLiked: false,
+    isBookmarked: false,
+    imageUrl: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600&auto=format&fit=crop&q=80',
+    comments: [
+      {
+        id: 'c4-1',
+        author: { name: '달빛세레나데', personalColor: '겨울 쿨톤' },
+        content: '블루블랙 찐입니다... 갈색 염색했을 때랑 사진 비교해보면 차이 엄청나요!',
+        createdAt: '1일 전',
+      },
+    ],
+  },
+  {
+    id: 'post-5',
+    author: {
+      name: '컬러컨설턴트_수연',
+      avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80',
+      personalColor: '전문가 팁',
+      skinType: '전체 피부용',
+    },
+    title: '[전문가 팁] 파운데이션 옐로우 베이스(W) vs 핑크 베이스(C) 3초 구별법',
+    content:
+      '많은 분들이 "얼굴에 홍조가 있으니 옐로우 베이스로 덮어야지" 하다가 잿빛으로 칙칙해지는 실수를 하십니다.\n\n정확한 공식:\n1. 턱선과 목이 만나는 경계에 옐로우 베이스와 핑크 베이스를 1cm씩 나란히 펴 바릅니다.\n2. 5분 뒤 자연광(창가)에서 보았을 때 목과 경계선 없이 자연스럽게 녹아드는 컬러가 본인의 베이스입니다.\n- 웜톤: 목선이 노란빛을 띠므로 W(Warm) 베이스가 안정적입니다.\n- 쿨톤: 옐로우를 바르면 안색이 누렇게 뜹니다. C(Cool) 또는 맑은 상아빛 N(Neutral) 베이스를 선택하세요!',
+    seasonCategory: 'all',
+    tags: ['베이스메이크업', '파운데이션', '호수선택', '전문가칼럼', '웜쿨구별'],
+    likes: 350,
+    commentsCount: 47,
+    bookmarksCount: 412,
+    createdAt: '3일 전',
+    isLiked: false,
+    isBookmarked: true,
+    comments: [],
+  },
+];

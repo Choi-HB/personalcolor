@@ -1,0 +1,10 @@
+{
+  "name": "컬러모어 - AI 퍼스널 컬러 진단 & 뷰티 커뮤니티",
+  "description": "사진 한 장으로 피부 톤과 계절 타입을 정밀 분석하고, 맞춤 화장품 추천과 퍼스널 컬러별 뷰티 팁을 나누는 커뮤니티 및 진단 기록 보관함.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
