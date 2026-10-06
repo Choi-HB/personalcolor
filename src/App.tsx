@@ -7,7 +7,6 @@ import { CommunityView } from './components/CommunityView';
 import { MyPageView } from './components/MyPageView';
 import { PersonalColorResult, UserProfile, SeasonKey } from './types/personalColor';
 import { Storage } from './utils/storage';
-import { Sparkles, Heart } from 'lucide-react';
 
 export default function App() {
   const [currentTab, setCurrentTab] = useState<TabType>('diagnose');
@@ -127,23 +126,6 @@ export default function App() {
           />
         )}
       </main>
-
-      {/* Footer */}
-      <footer className="bg-white border-t border-stone-200 py-8 text-center text-xs text-stone-600">
-        <div className="max-w-5xl mx-auto px-4 space-y-2">
-          <div className="flex items-center justify-center gap-1.5 font-bold text-stone-800">
-            <Sparkles className="w-3.5 h-3.5 text-rose-500" />
-            <span>컬러모어 (ColorMore) · AI K-Beauty 퍼스널 컬러 진단</span>
-          </div>
-          <p className="max-w-md mx-auto text-[11px] text-stone-600 leading-relaxed">
-            본 서비스는 정밀 컴퓨터 비전 및 AI 피부 픽셀 분광 분석을 통해 봄 웜톤, 여름 쿨톤, 가을 웜톤, 겨울 쿨톤을 진단합니다.
-            자연광에서 민낯 촬영 시 최적의 결과를 얻을 수 있습니다.
-          </p>
-          <p className="text-[10px] text-stone-600 pt-2">
-            © 2026 ColorMore. All rights reserved.
-          </p>
-        </div>
-      </footer>
     </div>
   );
 }

@@ -18,6 +18,16 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json({ limit: '30mb' }));
 app.use(express.urlencoded({ extended: true, limit: '30mb' }));
 
+// Google AdSense ads.txt verification route
+app.get('/ads.txt', (_req: Request, res: Response) => {
+  res.type('text/plain; charset=utf-8').send('google.com, pub-8987431890843095, DIRECT, f08c47fec0942fa0\n');
+});
+
+// Search engine & AdSense crawler robots.txt route
+app.get('/robots.txt', (_req: Request, res: Response) => {
+  res.type('text/plain; charset=utf-8').send('User-agent: *\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n');
+});
+
 // Initialize Gemini AI client on server side
 const apiKey = process.env.GEMINI_API_KEY;
 let aiClient: GoogleGenAI | null = null;
