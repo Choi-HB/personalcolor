@@ -28,6 +28,16 @@ app.get('/robots.txt', (_req: Request, res: Response) => {
   res.type('text/plain; charset=utf-8').send('User-agent: *\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n');
 });
 
+// Google Search Console site verification HTML file route
+app.get('/google488ff891c0ae2975.html', (_req: Request, res: Response) => {
+  res.type('text/html; charset=utf-8').send('google-site-verification: google488ff891c0ae2975.html');
+});
+
+// Naver Search Advisor site verification HTML file route
+app.get('/naverc00c6d8578ec91e28705fa74e26db3bf.html', (_req: Request, res: Response) => {
+  res.type('text/html; charset=utf-8').send('naver-site-verification: naverc00c6d8578ec91e28705fa74e26db3bf.html');
+});
+
 // Initialize Gemini AI client on server side
 const apiKey = process.env.GEMINI_API_KEY;
 let aiClient: GoogleGenAI | null = null;
