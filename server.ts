@@ -25,7 +25,9 @@ app.get('/ads.txt', (_req: Request, res: Response) => {
 
 // Search engine & AdSense crawler robots.txt route
 app.get('/robots.txt', (_req: Request, res: Response) => {
-  res.type('text/plain; charset=utf-8').send('User-agent: *\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n');
+  res
+    .type('text/plain; charset=utf-8')
+    .send('User-agent: *\nAllow: /\n\nUser-agent: Yeti\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n');
 });
 
 // Google Search Console site verification HTML file route
