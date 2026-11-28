@@ -40,6 +40,13 @@ app.get('/naverc00c6d8578ec91e28705fa74e26db3bf.html', (_req: Request, res: Resp
   res.type('text/html; charset=utf-8').send('naver-site-verification: naverc00c6d8578ec91e28705fa74e26db3bf.html');
 });
 
+// Bing Webmaster Tools site verification XML file route
+app.get('/BingSiteAuth.xml', (_req: Request, res: Response) => {
+  res
+    .type('application/xml; charset=utf-8')
+    .send('<?xml version="1.0"?>\n<users>\n\t<user>BDAF3569A12EEF30BC6884E4A189C0AD</user>\n</users>\n');
+});
+
 // Initialize Gemini AI client on server side
 const apiKey = process.env.GEMINI_API_KEY;
 let aiClient: GoogleGenAI | null = null;
