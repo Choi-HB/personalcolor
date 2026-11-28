@@ -382,6 +382,54 @@ export const VirtualDrapeLab: React.FC<VirtualDrapeLabProps> = ({
           </div>
         </div>
       </div>
+
+      {/* Editorial Publisher Content: How to Interpret Virtual Draping */}
+      <article className="bg-white rounded-2xl border border-stone-200 p-6 sm:p-8 shadow-xs space-y-5 mt-8">
+        <div>
+          <span className="text-xs font-bold text-rose-600 uppercase tracking-wider">
+            Draping Interpretation Guide
+          </span>
+          <h3 className="text-lg sm:text-xl font-extrabold text-stone-900 mt-1">
+            가상 드레이핑(천 대보기) 결과 판독 & 웜/쿨 비교 핵심 포인트
+          </h3>
+          <p className="text-xs sm:text-sm text-stone-600 mt-1 leading-relaxed">
+            오프라인 퍼스널 컬러 컨설팅에서 120여 종의 천을 턱 밑에 대보는 이유는 색상의 반사광이 얼굴 피부와
+            명암 대비에 미치는 반응을 확인하기 위해서입니다. 아래 3가지 기준으로 천을 비교해 보세요.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="p-4 rounded-xl bg-stone-50 border border-stone-200/80 space-y-1.5">
+            <h4 className="text-xs sm:text-sm font-bold text-stone-900">
+              1. 턱선과 눈 밑 다크서클 변화
+            </h4>
+            <p className="text-xs text-stone-600 leading-relaxed">
+              내 톤에 맞는 베스트 천을 대면 턱선 아래 짙은 그림자가 옅어지고 다크서클과 팔자주름이 한결
+              부드럽게 정돈되어 보입니다. 반대로 맞지 않는 색상은 눈 밑 음영이 도드라지고 피곤해 보입니다.
+            </p>
+          </div>
+
+          <div className="p-4 rounded-xl bg-stone-50 border border-stone-200/80 space-y-1.5">
+            <h4 className="text-xs sm:text-sm font-bold text-stone-900">
+              2. 얼굴 외곽 라인 & 붉은기/노란기 균형
+            </h4>
+            <p className="text-xs text-stone-600 leading-relaxed">
+              웜톤에게 너무 차가운 코발트 블루나 푸른 핑크를 대면 피부가 창백해지거나 핏기 없어 보이고,
+              쿨톤에게 노란 머스타드나 짙은 카키를 대면 얼굴빛이 누렇게 뜨는 황달 현상이 나타나기 쉽습니다.
+            </p>
+          </div>
+
+          <div className="p-4 rounded-xl bg-stone-50 border border-stone-200/80 space-y-1.5">
+            <h4 className="text-xs sm:text-sm font-bold text-stone-900">
+              3. 명도·채도 대비와 이목구비 선명도
+            </h4>
+            <p className="text-xs text-stone-600 leading-relaxed">
+              2분할 비교 모드에서 좌우 웜/쿨 천을 동시에 띄웠을 때, 시선이 옷(천)이 아니라 자연스럽게
+              눈동자와 얼굴 중심에 머무르며 피부 결이 매끈해 보이는 쪽이 나의 베스트 영역입니다.
+            </p>
+          </div>
+        </div>
+      </article>
     </div>
   );
 };

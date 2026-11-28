@@ -486,6 +486,46 @@ export const MyPageView: React.FC<MyPageViewProps> = ({
           )}
         </div>
       )}
+
+      {/* Quick Seasonal Reference & Pouch Curation Guide */}
+      <section className="bg-white rounded-2xl border border-stone-200 p-6 shadow-xs space-y-4">
+        <div>
+          <h3 className="text-base font-extrabold text-stone-900">
+            퍼스널 컬러별 파우치 큐레이션 & 쇼핑 체크 가이드
+          </h3>
+          <p className="text-xs text-stone-600 mt-1 leading-relaxed">
+            진단 리포트에서 저장한 내 파우치 아이템과 커뮤니티 스크랩 팁을 4계절 톤 기준과 함께 비교해
+            보면 중복 구매 없이 나에게 꼭 맞는 데일리 화장품을 구성할 수 있습니다.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div className="p-3.5 rounded-xl bg-amber-50/50 border border-amber-200/70 space-y-1">
+            <span className="font-extrabold text-amber-900 block">봄 웜톤 (Spring)</span>
+            <p className="text-stone-600 leading-snug">
+              맑은 피치·살구·코랄 글로우 립과 옐로우 골드 포인트, 아이보리/크림 상의 추천
+            </p>
+          </div>
+          <div className="p-3.5 rounded-xl bg-sky-50/50 border border-sky-200/70 space-y-1">
+            <span className="font-extrabold text-sky-900 block">여름 쿨톤 (Summer)</span>
+            <p className="text-stone-600 leading-snug">
+              투명한 베이비 핑크·로즈 모브 틴트, 실버/화이트 골드 주얼리와 라벤더·소라빛 코디
+            </p>
+          </div>
+          <div className="p-3.5 rounded-xl bg-orange-50/50 border border-orange-200/70 space-y-1">
+            <span className="font-extrabold text-orange-950 block">가을 웜톤 (Autumn)</span>
+            <p className="text-stone-600 leading-snug">
+              브릭 칠리·누드 베이지 매트/벨벳 립, 음영 섀도우와 브론즈·카키·머스타드 코디
+            </p>
+          </div>
+          <div className="p-3.5 rounded-xl bg-indigo-50/50 border border-indigo-200/70 space-y-1">
+            <span className="font-extrabold text-indigo-950 block">겨울 쿨톤 (Winter)</span>
+            <p className="text-stone-600 leading-snug">
+              루비 레드·체리 플럼 고발색 립, 흑백 고대비 스타일링과 플래티넘·실버 주얼리
+            </p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };

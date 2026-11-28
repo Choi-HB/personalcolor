@@ -1,8 +1,8 @@
 import React from 'react';
-import { Sparkles, Camera, Palette, Users, UserCheck } from 'lucide-react';
+import { Sparkles, Camera, Palette, Users, UserCheck, BookOpen } from 'lucide-react';
 import { UserProfile } from '../types/personalColor';
 
-export type TabType = 'diagnose' | 'result' | 'drape' | 'community' | 'mypage';
+export type TabType = 'diagnose' | 'result' | 'drape' | 'guide' | 'community' | 'mypage';
 
 interface HeaderProps {
   currentTab: TabType;
@@ -85,6 +85,18 @@ export const Header: React.FC<HeaderProps> = ({
               </button>
 
               <button
+                onClick={() => onTabChange('guide')}
+                className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition-all ${
+                  currentTab === 'guide'
+                    ? 'bg-stone-900 text-white shadow-xs'
+                    : 'text-stone-600 hover:text-stone-900 hover:bg-stone-100'
+                }`}
+              >
+                <BookOpen className="w-4 h-4" />
+                <span>컬러 백과</span>
+              </button>
+
+              <button
                 onClick={() => onTabChange('community')}
                 className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition-all ${
                   currentTab === 'community'
@@ -163,7 +175,7 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Mobile Bottom Navigation Bar (Thumb-friendly & perfectly aligned) */}
       <nav className="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-stone-200/90 shadow-[0_-2px_10px_rgba(0,0,0,0.04)]">
-        <div className="grid grid-cols-5 h-14">
+        <div className="grid grid-cols-6 h-14">
           <button
             onClick={() => onTabChange('diagnose')}
             className={`flex flex-col items-center justify-center gap-0.5 transition-colors ${
@@ -197,6 +209,16 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <Palette className="w-4 h-4" />
             <span className="text-[10px] tracking-tight">드레이프</span>
+          </button>
+
+          <button
+            onClick={() => onTabChange('guide')}
+            className={`flex flex-col items-center justify-center gap-0.5 transition-colors ${
+              currentTab === 'guide' ? 'text-rose-600 font-bold' : 'text-stone-500 hover:text-stone-800'
+            }`}
+          >
+            <BookOpen className="w-4 h-4" />
+            <span className="text-[10px] tracking-tight">백과</span>
           </button>
 
           <button

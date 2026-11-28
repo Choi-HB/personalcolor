@@ -21,15 +21,18 @@ import {
 import { SAMPLE_PHOTOS, SamplePhoto } from '../data/samplePhotos';
 import { SEASON_PRESETS } from '../data/seasonData';
 import { PersonalColorResult, SeasonKey } from '../types/personalColor';
+import { PersonalColorGuideSection } from './PersonalColorGuideSection';
 
 interface DiagnosisCameraUploadProps {
   onDiagnosisComplete: (result: PersonalColorResult, imageUrl: string) => void;
+  onNavigateToDrape?: () => void;
   isLoading: boolean;
   setIsLoading: (val: boolean) => void;
 }
 
 export const DiagnosisCameraUpload: React.FC<DiagnosisCameraUploadProps> = ({
   onDiagnosisComplete,
+  onNavigateToDrape,
   isLoading,
   setIsLoading,
 }) => {
@@ -452,7 +455,7 @@ export const DiagnosisCameraUpload: React.FC<DiagnosisCameraUploadProps> = ({
   const baseDim = getBaseDimensions();
 
   return (
-    <div className="max-w-4xl mx-auto px-4 py-8">
+    <div className="max-w-5xl mx-auto px-4 py-8">
       {/* Hidden native camera & file inputs */}
       <input
         type="file"
@@ -952,6 +955,9 @@ export const DiagnosisCameraUpload: React.FC<DiagnosisCameraUploadProps> = ({
           </div>
         )}
       </div>
+
+      {/* Rich Editorial Publisher Content: 4-Season Guide, Color Theory, Columns & FAQ */}
+      <PersonalColorGuideSection onNavigateToDrape={onNavigateToDrape} />
     </div>
   );
 };

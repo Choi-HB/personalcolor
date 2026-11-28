@@ -47,6 +47,30 @@ app.get('/BingSiteAuth.xml', (_req: Request, res: Response) => {
     .send('<?xml version="1.0"?>\n<users>\n\t<user>BDAF3569A12EEF30BC6884E4A189C0AD</user>\n</users>\n');
 });
 
+// Dynamic XML sitemap route for search engines (Google, Naver, Bing)
+app.get('/sitemap.xml', (req: Request, res: Response) => {
+  const proto = (req.headers['x-forwarded-proto'] as string)?.split(',')[0] || req.protocol || 'https';
+  const host = (req.headers['x-forwarded-host'] as string) || req.get('host') || 'localhost:3000';
+  const baseUrl = `${proto}://${host}`;
+  const today = new Date().toISOString().split('T')[0];
+
+  const urls = [
+    { loc: `${baseUrl}/`, priority: '1.0', changefreq: 'weekly' },
+    { loc: `${baseUrl}/guide`, priority: '0.9', changefreq: 'weekly' },
+    { loc: `${baseUrl}/drape`, priority: '0.8', changefreq: 'weekly' },
+    { loc: `${baseUrl}/community`, priority: '0.8', changefreq: 'daily' },
+  ];
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map(
+      (u) =>
+        `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
+    )
+    .join('\n')}\n</urlset>\n`;
+
+  res.type('application/xml; charset=utf-8').send(xml);
+});
+
 // Initialize Gemini AI client on server side
 const apiKey = process.env.GEMINI_API_KEY;
 let aiClient: GoogleGenAI | null = null;
