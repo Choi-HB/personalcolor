@@ -6,6 +6,7 @@ import { VirtualDrapeLab } from './components/VirtualDrapeLab';
 import { PersonalColorGuideSection } from './components/PersonalColorGuideSection';
 import { CommunityView } from './components/CommunityView';
 import { MyPageView } from './components/MyPageView';
+import { FamilySitesSection } from './components/FamilySitesSection';
 import { PersonalColorResult, UserProfile, SeasonKey } from './types/personalColor';
 import { Storage } from './utils/storage';
 
@@ -135,7 +136,7 @@ export default function App() {
       />
 
       {/* Main View Router */}
-      <main className="flex-1 pb-24 sm:pb-16">
+      <main className="flex-1 pb-4">
         {currentTab === 'diagnose' && (
           <DiagnosisCameraUpload
             onDiagnosisComplete={handleDiagnosisComplete}
@@ -190,6 +191,9 @@ export default function App() {
           />
         )}
       </main>
+
+      {/* Recommended Family Sites */}
+      <FamilySitesSection />
     </div>
   );
 }
