@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink, Globe, Camera, Sparkles, Target, Store } from 'lucide-react';
+import { ExternalLink, Globe, Camera, Sparkles, Target, Store, Cat } from 'lucide-react';
 
 interface FamilySite {
   title: string;
@@ -9,6 +9,12 @@ interface FamilySite {
 }
 
 const FAMILY_SITES: FamilySite[] = [
+  {
+    title: '고양이 소리 번역실',
+    url: 'https://yaongtrans.pages.dev/',
+    description: '음향 특징과 감정 신호를 분석해 상황 해석과 보호자 조언이 나와요.',
+    icon: <Cat className="w-4 h-4 text-violet-600" />,
+  },
   {
     title: '방구석에서 해외배경 사진찍기',
     url: 'https://product-bakone.pages.dev/',
@@ -58,7 +64,7 @@ export const FamilySitesSection: React.FC = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           {FAMILY_SITES.map((site) => (
             <a
               key={site.url}
@@ -78,7 +84,7 @@ export const FamilySitesSection: React.FC = () => {
                 </div>
                 <ExternalLink className="w-3.5 h-3.5 text-stone-400 group-hover:text-rose-500 shrink-0 mt-0.5 transition-colors" />
               </div>
-              <p className="text-[11px] text-stone-600 leading-relaxed line-clamp-2">
+              <p className="text-[11px] text-stone-600 leading-relaxed">
                 {site.description}
               </p>
             </a>
