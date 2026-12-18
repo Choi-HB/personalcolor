@@ -5,7 +5,7 @@ import { UserProfile } from '../types/personalColor';
 export type TabType = 'diagnose' | 'result' | 'drape' | 'guide' | 'community' | 'mypage';
 
 interface HeaderProps {
-  currentTab: TabType;
+  currentTab: TabType | null;
   onTabChange: (tab: TabType) => void;
   hasResult: boolean;
   pouchCount: number;

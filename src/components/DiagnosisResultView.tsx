@@ -730,6 +730,13 @@ export const DiagnosisResultView: React.FC<DiagnosisResultViewProps> = ({
           </div>
         </div>
       </div>
+
+      {/* Disclaimer (AdSense / content policy) */}
+      <p className="text-[11px] sm:text-xs text-stone-500 bg-white border border-stone-200 rounded-2xl px-4 py-3.5 leading-relaxed">
+        <strong className="text-stone-700">참고:</strong> 이 진단 리포트와 추천 정보는 옷·메이크업·헤어 컬러를 고르는 데 도움을 주는
+        뷰티·스타일링 참고용 콘텐츠이며, 피부 질환이나 건강 상태를 확인하는 의학적 진단·치료를 대신하지 않습니다. 촬영 조명·화면 색
+        설정·실제 제품 발색에 따라 결과가 달라질 수 있습니다.
+      </p>
     </div>
   );
 };

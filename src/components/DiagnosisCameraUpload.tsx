@@ -486,6 +486,9 @@ export const DiagnosisCameraUpload: React.FC<DiagnosisCameraUploadProps> = ({
           사진 한 장으로 피부 언더톤, 명도, 채도, 눈동자와 모발 색상을 분석하고
           인생 화장품과 베스트 스타일링을 추천해 드립니다.
         </p>
+        <p className="mt-2 text-[11px] sm:text-xs text-stone-500 max-w-xl mx-auto leading-relaxed">
+          무료 뷰티·스타일링 참고용 콘텐츠이며, 의학적 진단이나 치료를 대신하지 않습니다. 사진은 진단을 위해서만 사용되고 서버에 저장되지 않습니다.
+        </p>
       </div>
 
       {/* Mode Selection Tabs */}

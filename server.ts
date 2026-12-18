@@ -1,5 +1,6 @@
 import express, { Request, Response } from 'express';
 import path from 'path';
+import fs from 'fs';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 import { GoogleGenAI, Type } from '@google/genai';
@@ -27,7 +28,55 @@ app.get('/ads.txt', (_req: Request, res: Response) => {
 app.get('/robots.txt', (_req: Request, res: Response) => {
   res
     .type('text/plain; charset=utf-8')
-    .send('User-agent: *\nAllow: /\n\nUser-agent: Yeti\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n');
+    .send(
+      [
+        'User-agent: *',
+        'Allow: /',
+        '',
+        'User-agent: Yeti',
+        'Allow: /',
+        '',
+        'User-agent: Mediapartners-Google',
+        'Allow: /',
+        '',
+        '# AI search & answer engines: allowed to crawl and cite public content',
+        'User-agent: GPTBot',
+        'Allow: /',
+        '',
+        'User-agent: OAI-SearchBot',
+        'Allow: /',
+        '',
+        'User-agent: ChatGPT-User',
+        'Allow: /',
+        '',
+        'User-agent: PerplexityBot',
+        'Allow: /',
+        '',
+        'User-agent: ClaudeBot',
+        'Allow: /',
+        '',
+        'User-agent: Google-Extended',
+        'Allow: /',
+        '',
+        'Sitemap: https://personalcolor-ao0.pages.dev/sitemap.xml',
+        '',
+      ].join('\n')
+    );
+});
+
+// llms.txt for AI search engines (GEO)
+app.get('/llms.txt', (_req: Request, res: Response) => {
+  const candidates = [
+    path.resolve(__dirname, 'public/llms.txt'),
+    path.resolve(__dirname, 'dist/llms.txt'),
+  ];
+  for (const candidate of candidates) {
+    if (fs.existsSync(candidate)) {
+      res.type('text/plain; charset=utf-8').send(fs.readFileSync(candidate, 'utf8'));
+      return;
+    }
+  }
+  res.type('text/plain; charset=utf-8').send('# 컬러모어 (Colormore)\n\nhttps://personalcolor-ao0.pages.dev/\n');
 });
 
 // Google Search Console site verification HTML file route
@@ -47,27 +96,28 @@ app.get('/BingSiteAuth.xml', (_req: Request, res: Response) => {
     .send('<?xml version="1.0"?>\n<users>\n\t<user>BDAF3569A12EEF30BC6884E4A189C0AD</user>\n</users>\n');
 });
 
-// Dynamic XML sitemap route for search engines (Google, Naver, Bing)
-app.get('/sitemap.xml', (req: Request, res: Response) => {
-  const proto = (req.headers['x-forwarded-proto'] as string)?.split(',')[0] || req.protocol || 'https';
-  const host = (req.headers['x-forwarded-host'] as string) || req.get('host') || 'localhost:3000';
-  const baseUrl = `${proto}://${host}`;
-  const today = new Date().toISOString().split('T')[0];
-
+// Dynamic XML sitemap route for search engines (Google, Naver, Bing) — Korean-only site
+app.get('/sitemap.xml', (_req: Request, res: Response) => {
+  const baseUrl = 'https://personalcolor-ao0.pages.dev';
+  const lastmod = '2026-12-19';
   const urls = [
-    { loc: `${baseUrl}/`, priority: '1.0', changefreq: 'weekly' },
-    { loc: `${baseUrl}/guide`, priority: '0.9', changefreq: 'weekly' },
-    { loc: `${baseUrl}/drape`, priority: '0.8', changefreq: 'weekly' },
-    { loc: `${baseUrl}/community`, priority: '0.8', changefreq: 'daily' },
+    { path: '/', priority: '1.0', changefreq: 'weekly' },
+    { path: '/guide', priority: '0.9', changefreq: 'weekly' },
+    { path: '/drape', priority: '0.8', changefreq: 'weekly' },
+    { path: '/community', priority: '0.7', changefreq: 'daily' },
+    { path: '/about', priority: '0.6', changefreq: 'monthly' },
+    { path: '/mypage', priority: '0.5', changefreq: 'monthly' },
+    { path: '/result', priority: '0.4', changefreq: 'monthly' },
+    { path: '/contact', priority: '0.4', changefreq: 'monthly' },
+    { path: '/privacy', priority: '0.3', changefreq: 'yearly' },
+    { path: '/terms', priority: '0.3', changefreq: 'yearly' },
   ];
-
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map(
       (u) =>
-        `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
+        `  <url>\n    <loc>${baseUrl}${u.path}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
     )
     .join('\n')}\n</urlset>\n`;
-
   res.type('application/xml; charset=utf-8').send(xml);
 });
 

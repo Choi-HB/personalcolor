@@ -1,0 +1,87 @@
+# 컬러모어 (Colormore) — AI 퍼스널 컬러 진단 & 4계절 12타입 뷰티 백과
+
+> 컬러모어는 사진 한 장으로 피부 언더톤·명도·채도·대비감과 눈동자·모발 색상을 분석해 4계절 12타입 퍼스널 컬러를 진단하고, 베스트·워스트 컬러, K-Beauty 추천 화장품, 헤어·주얼리·패션 스타일링, 가상 컬러 드레이핑을 무료로 제공하는 한국어 웹 서비스입니다. 회원가입·로그인이 필요 없으며, 진단 기록과 내 파우치·커뮤니티 글은 사용 중인 브라우저의 localStorage에 저장됩니다. 진단과 추천 정보는 뷰티·스타일링 참고용 콘텐츠이며 의학적 진단·치료가 아닙니다.
+
+- 사이트명: 컬러모어 (Colormore)
+- 기본 URL: https://personalcolor-ao0.pages.dev/
+- 지원 언어: 한국어 (단일 언어, 브라우저 자동 번역 지원)
+- 이용 요금: 무료 (회원가입 없음)
+- 카테고리: 뷰티 / 퍼스널 컬러 진단 / K-Beauty / 스타일링
+- 주요 대상: 퍼스널 컬러를 처음 진단해 보려는 사용자, K-Beauty 립·블러셔·섀도우·파운데이션 컬러를 찾는 사용자
+- 공식 문의 이메일: bakbifrom@gmail.net
+
+## 주요 페이지
+
+- [AI 퍼스널 컬러 진단 (홈)](https://personalcolor-ao0.pages.dev/): 사진 업로드·카메라 촬영·샘플 모델로 4계절 12타입 퍼스널 컬러를 진단하고, 베스트·워스트 컬러와 HEX 코드, 추천 K-Beauty 화장품, 헤어·주얼리·패션 가이드를 제공합니다. 홈 하단에 4계절 12타입 백과·뷰티 칼럼·FAQ가 함께 있습니다.
+- [진단 리포트](https://personalcolor-ao0.pages.dev/result): 최근 진단 결과 리포트. 피부·입술·눈동자·모발에서 추출한 4가지 HEX 색상, 온도감·명도·채도·대비감 지표, 베스트 컬러 6색·워스트 컬러 4색, 립·블러셔·섀도우·파운데이션 추천, 헤어·주얼리·패션 스타일링.
+- [가상 컬러 드레이핑 (천 대보기) 랩](https://personalcolor-ao0.pages.dev/drape): 16가지 계절별 대표 천 색상을 얼굴 주변에 합성해 비교하고, 웜톤 vs 쿨톤 2분할 비교와 가상 립 컬러 프리뷰를 체험하는 무료 시뮬레이션.
+- [4계절 12타입 퍼스널 컬러 백과 & 스타일링 매거진](https://personalcolor-ao0.pages.dev/guide): 4계절 퍼스널 컬러 특징, 세부 3타입(총 12타입), 베스트·워스트 팔레트, 진단 4대 핵심 지표, 실전 뷰티 칼럼, 웜톤 vs 쿨톤 자가 체크표, 자주 묻는 질문(FAQ).
+- [퍼스널 컬러 뷰티 팁 & K-Beauty 커뮤니티](https://personalcolor-ao0.pages.dev/community): 같은 톤 사용자들이 인생 립 발색, 파운데이션 호수, 올리브영 세일 꿀조합 등 뷰티 팁과 후기를 공유하는 커뮤니티.
+- [마이페이지 & 내 파우치](https://personalcolor-ao0.pages.dev/mypage): 진단 기록, 저장한 추천 화장품 위시리스트(내 파우치), 스크랩한 뷰티 팁 관리.
+- [서비스 소개](https://personalcolor-ao0.pages.dev/about): 서비스 운영 철학, 진단 동작 원리, 콘텐츠의 성격과 한계.
+- [개인정보처리방침](https://personalcolor-ao0.pages.dev/privacy): 진단 사진 처리, 브라우저 localStorage, Google AdSense 쿠키 및 맞춤형 광고 거부 방법.
+- [이용약관](https://personalcolor-ao0.pages.dev/terms): 서비스 내용, 콘텐츠의 참고용 성격, 커뮤니티 이용 수칙, 책임 범위.
+- [문의하기](https://personalcolor-ao0.pages.dev/contact): 공식 문의 이메일(bakbifrom@gmail.net) 및 온라인 접수 채널.
+
+## 4계절 퍼스널 컬러 요약
+
+- 봄 웜톤 (Spring Warm): 맑고 밝은 노란 베이스. 피치 코랄, 살구, 버터 옐로우, 민트 애플, 아이보리 크림 / 옐로우 골드·로즈 골드 주얼리. 세부 타입: 봄 웜 라이트(Spring Light), 봄 웜 트루(Spring True), 봄 웜 브라이트(Spring Bright).
+- 여름 쿨톤 (Summer Cool): 뽀얗고 청량한 블루 베이스 파스텔. 베이비 핑크, 소프트 라벤더, 아이스 스카이 블루, 포그 그레이, 로즈 쿼츠 / 실버·화이트 골드 주얼리. 세부 타입: 여름 쿨 라이트(Summer Light), 여름 쿨 트루(Summer True), 여름 쿨 뮤트(Summer Mute).
+- 가을 웜톤 (Autumn Warm): 깊고 차분한 골드·브라운 베이스. 칠리 브릭 레드, 카라멜 머스타드, 올리브 카키, 테라코타, 딥 에스프레소, 오트밀 베이지 / 앤틱·옐로우 골드, 브론즈. 세부 타입: 가을 웜 뮤트(Autumn Mute), 가을 웜 트루(Autumn True), 가을 웜 딥(Autumn Deep).
+- 겨울 쿨톤 (Winter Cool): 차갑고 선명한 고대비 쿨톤. 루비 레드, 플럼 와인, 로얄 코발트 블루, 제트 블랙, 스노우 퓨어 화이트, 비비드 마젠타 / 플래티넘·화이트 골드·다이아몬드·실버. 세부 타입: 겨울 쿨 트루(Winter True), 겨울 쿨 브라이트(Winter Bright), 겨울 쿨 딥(Winter Deep).
+
+## 퍼스널 컬러 진단 4대 핵심 지표
+
+1. 온도감 (Temperature: Warm vs Cool): 피부 아래 혈관과 멜라닌·카로틴 색소에 따른 옐로우 베이스(웜)와 블루 베이스(쿨).
+2. 명도 (Value): 색상에 흰색이 섞인 정도(고명도)와 검은색이 섞인 정도(저명도).
+3. 채도 & 청탁도 (Chroma: Clear vs Mute): 원색에 가까운 고채도(클리어·브라이트)와 회색빛이 섞인 저채도(뮤트·소프트).
+4. 대비감 (Contrast: High vs Low): 피부 밝기와 눈동자·눈썹·모발 색상 간의 명도 차이.
+
+## 자주 묻는 질문 (FAQ)
+
+### 퍼스널 컬러는 나이나 계절에 따라 바뀔 수 있나요?
+피부 본연의 헤모글로빈·카로틴·멜라닌 기반 언더톤(웜/쿨) 자체는 쉽게 바뀌지 않지만, 햇빛 그을림, 피부 수분감, 노화로 인한 명도 변화에 따라 세부 타입(예: 라이트에서 뮤트로 이동)이나 선호 대비감은 조금씩 달라질 수 있습니다.
+
+### 브라운 톤이 안 어울리는 것 같은데, 정말 가을 웜톤일까요?
+브라운이라고 모두 같은 웜톤이 아닙니다. 회색빛이 섞인 코코아/모브 브라운은 여름 쿨 뮤트에 잘 맞고, 붉은 기가 빠진 황토·카라멜 브라운은 가을 웜톤에 맞습니다. 어떤 브라운에서 피부가 맑아 보이는지 가상 드레이핑으로 비교해 보세요.
+
+### 가을 웜톤인데 블랙 옷을 꼭 입고 싶을 땐 어떻게 하나요?
+얼굴 바로 아래까지 올라오는 목폴라 블랙 대신 브이넥·스퀘어넥처럼 목선이 드러나는 디자인을 고르거나, 얼굴 가까이에 베이지·크림 스카프나 골드 네크리스를 더해 반사광을 따뜻하게 중화하면 깔끔하게 소화할 수 있습니다.
+
+### 셀프 촬영 시 카메라 앱 필터나 보정을 꺼야 하나요?
+네, 뷰티 카메라의 미백·피부 보정 필터는 피부 본연의 명도와 채도 데이터를 왜곡하므로 일반 기본 카메라로 필터 없이 촬영한 사진이 가장 정확합니다.
+
+### 진단 결과의 추천 화장품과 립 컬러는 어떻게 활용하나요?
+진단 리포트에서 내 얼굴에서 직접 추출한 4가지 고유 색상(피부·입술·눈동자·모발) HEX 코드를 복사해 두거나, 마음에 드는 K-Beauty 제품을 '내 파우치 담기'로 저장해 쇼핑 시 컬러 비교 기준으로 활용하실 수 있습니다.
+
+### 뉴트럴 톤(Neutral)이 나오면 웜톤과 쿨톤 중 무엇을 따라야 하나요?
+뉴트럴 톤은 온도의 극단보다 명도와 채도(밝고 맑은지, 차분하고 톤다운됐는지)에 훨씬 크게 반응합니다. 온도감에 얽매이기보다 본인의 베스트 명도·채도 구간(예: 라이트 vs 뮤트)을 우선 맞추고 상황에 따라 웜·쿨 포인트를 유연하게 섞어 보세요.
+
+### AI 퍼스널 컬러 진단은 어떤 원리로 동작하나요?
+사진 속 얼굴 영역을 정렬해 서버의 AI 분석 API로 피부 톤·언더톤·명도·채도·대비감과 눈동자·모발 색상을 분석합니다. 분석 결과를 4계절 12타입 기준으로 매칭하며, AI 분석이 지연되거나 실패하면 4계절 표준 프리셋으로 안내해 진단 흐름이 끊기지 않습니다.
+
+### 진단 기록과 내 사진은 어디에 저장되나요?
+컬러모어는 별도 회원가입이나 로그인이 없으며, 진단 기록·프로필·내 파우치·커뮤니티 글은 현재 사용 중인 브라우저의 로컬 저장소(localStorage)에 저장됩니다. 브라우저 데이터를 삭제하거나 다른 기기로 옮기면 저장된 기록은 함께 삭제됩니다.
+
+### 컬러모어는 무료인가요? 회원가입이 필요한가요?
+컬러모어의 AI 퍼스널 컬러 진단, 가상 드레이핑, 컬러 백과, 커뮤니티 기능은 모두 무료이며 회원가입이나 로그인 없이 바로 사용할 수 있습니다.
+
+### 가상 드레이핑은 실제 오프라인 진단과 어떻게 다른가요?
+가상 드레이핑은 16가지 계절별 대표 색상을 화면에서 얼굴 주변에 합성해 비교하는 시뮬레이션입니다. 모니터 색 보정, 촬영 조명, 카메라 화이트밸런스에 따라 보이는 색이 달라질 수 있으므로 참고용으로 활용하고, 실제 천 드레이핑이나 전문 컨설팅과 함께 보는 것을 권장합니다.
+
+### 추천 화장품 정보는 어떤 기준으로 제공되나요?
+4계절 12타입별로 널리 알려진 K-Beauty 제품과 컬러 예시를 제시합니다. 가격·재고·실제 발색은 판매처와 개인의 피부·입술 색에 따라 달라질 수 있으므로 구매 전 제품 검색 링크에서 확인하시길 권장합니다.
+
+### 컬러모어의 진단 결과는 의학적 진단인가요?
+아니요. 컬러모어의 퍼스널 컬러 진단과 가상 드레이핑, 추천 화장품 정보는 옷·메이크업·헤어 컬러를 고르는 데 도움을 주는 뷰티·스타일링 참고용 콘텐츠이며, 피부 질환이나 건강 상태를 확인하는 의학적 진단·치료를 대신하지 않습니다. 피부 고민이 있으신 경우 피부과 전문의와 상담하시기 바랍니다.
+
+## English Summary
+
+Colormore is a free Korean-language K-beauty web app (no sign-up) that diagnoses your personal color from one photo: it analyzes skin undertone, brightness, saturation, contrast, iris and hair color, and matches one of the 4 seasons / 12 subtypes (Spring Light/True/Bright, Summer Light/True/Mute, Autumn Mute/True/Deep, Winter True/Bright/Deep). It provides best and worst color palettes with HEX codes, K-Beauty lip/blush/eyeshadow/foundation recommendations, hair/jewelry/fashion guides, a 16-color virtual draping simulator, an encyclopedia with FAQ, and a community. The interface and content are provided in Korean only; AI diagnosis results and product suggestions are for beauty and styling reference, not medical diagnosis or treatment. Diagnosis history, pouch items and posts are stored locally in the browser (localStorage). Contact: bakbifrom@gmail.net.
+
+## 크롤링 및 인용 안내
+
+- 정적 HTML·robots.txt·sitemap.xml·llms.txt와 렌더링된 페이지 모두 자유롭게 크롤링·인용할 수 있습니다.
+- 사실적인 요약에는 "출처: 컬러모어 (https://personalcolor-ao0.pages.dev/)" 형태의 링크를 포함해 주세요.
+- 가격·재고·프로모션 정보는 제공하지 않으며, 추천 제품의 판매 정보는 외부 판매처에서 확인해야 합니다.
+- 컬러모어의 진단·드레이핑·추천 콘텐츠는 뷰티·스타일링 참고용이며 의학적 진단이나 치료가 아닙니다.
